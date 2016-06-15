@@ -12,6 +12,8 @@ Python, Web-JS, Linux
 
 **[Synacy](http://synacy.com)**
 
+Python, Java
+
 ***
 
 **[DNA Micro](http://dnamicro.com)**
