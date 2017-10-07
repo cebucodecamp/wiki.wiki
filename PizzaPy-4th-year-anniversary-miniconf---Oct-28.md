@@ -51,3 +51,9 @@
 - https://twitter.com/WWCodeManila (reach out)
 - PSF (reach out)
 - Durian Py (reach out)
+
+
+## Talk Format
+- 2 beginner
+- 1 Intermediate
+- 1 advanced
