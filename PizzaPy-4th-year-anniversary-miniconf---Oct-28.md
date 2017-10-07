@@ -48,10 +48,11 @@
 - 12:30 Lunch break with lighetning talks 
 ## TODO by Murat, Sab
 - Ask Fullspeed for talks, sponsors etc
+- ask Andrea for a talk 
 - https://twitter.com/WWCodeManila (reach out)
 - PSF (reach out)
 - Durian Py (reach out)
-
+- Darly reaching out to people in Manila & Mindanao
 
 ## Talk Format
 - 2 beginner
