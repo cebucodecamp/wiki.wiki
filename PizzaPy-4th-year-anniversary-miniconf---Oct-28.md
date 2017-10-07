@@ -58,3 +58,8 @@
 - 2 beginner
 - 1 Intermediate
 - 1 advanced
+
+## Ownership
+- Hackathon : Sab
+- Food & B: Daryl
+- Video/ Audio Recording: Murat
